@@ -162,9 +162,9 @@ python scripts/pangenome_ecology.py \
 
 Raw shared-family counts are strongly affected by sample size. Prefer rarefied similarity for comparisons among groups. Gene-family sharing does not by itself demonstrate recent horizontal transfer. Interpret results alongside a core-genome phylogeny, lineage assignments, study provenance, and geography.
 
-## Development status
+## Research release and development status
 
-PANOPTICON is under active development. Record the Git commit and command line used for each analysis.
+PANOPTICON is under active development. See the [v0.2.0 release notes](RELEASE_NOTES_v0.2.0.md) for the proposed source snapshot and its scope. Record the Git commit and command line used for each analysis.
 
 ```bash
 git rev-parse HEAD
@@ -172,7 +172,7 @@ git rev-parse HEAD
 
 ## Citation
 
-A formal manuscript is in development. Until then, cite this repository and the relevant upstream pangenome software.
+A formal manuscript is in development. Use the [software citation metadata](CITATION.cff) and cite the relevant upstream pangenome software.
 
 ## Licence
 
