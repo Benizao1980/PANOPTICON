@@ -1,0 +1,18 @@
+{
+  "title": "PANOPTICON",
+  "description": "Research software for exploring bacterial pangenome structure, gene content and ecological variation using pangenome outputs and sample metadata.",
+  "upload_type": "software",
+  "version": "0.2.0",
+  "creators": [
+    {
+      "name": "Pascoe, Ben",
+      "orcid": "0000-0001-6376-5121",
+      "affiliation": "Ineos Oxford Institute for Antimicrobial Research, University of Oxford"
+    }
+  ],
+  "keywords": [
+    "pangenome",
+    "gene content",
+    "research software"
+  ]
+}

@@ -5,6 +5,9 @@ message: "Please cite PANOPTICON and the upstream pangenome software used in you
 authors:
   - family-names: Pascoe
     given-names: Ben
+    orcid: "https://orcid.org/0000-0001-6376-5121"
+    affiliation: "Ineos Oxford Institute for Antimicrobial Research, University of Oxford"
 repository-code: "https://github.com/Benizao1980/PANOPTICON"
-version: 0.2.0
+version: "0.2.0"
+abstract: "Research software for exploring bacterial pangenome structure, gene content and ecological variation using pangenome outputs and sample metadata."
 license: "NOASSERTION"
